@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="purpleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A064FF" />
+      <stop offset="100%" stop-color="#ffffff" />
+    </linearGradient>
+  </defs>
+
+  <g transform="translate(50, 50)" fill="none" stroke="url(#purpleGrad)" stroke-linecap="round" stroke-linejoin="round">
+    
+    <path d="M 130,220 C 60,180 50,280 110,320 C 180,360 210,240 140,180 C 100,140 120,80 180,120 C 220,150 170,230 110,210" stroke-width="4.5" />
+    <path d="M 140,180 C 160,130 220,100 250,150 C 270,190 200,260 170,300 C 130,350 180,400 240,380 C 310,350 290,260 230,280" stroke-width="3.5" />
+    
+    <path d="M 230,280 C 260,240 280,240 295,265 C 315,300 270,350 330,340 C 380,330 400,270 385,220" stroke-width="7" />
+    <path d="M 360,300 C 385,325 410,325 430,290 C 455,250 420,150 460,110" stroke-width="6.5" />
+    
+    <path d="M 270,220 L 280,225 L 275,235 L 265,230 Z" fill="url(#purpleGrad)" stroke="none" />
+    <path d="M 255,190 L 275,180" stroke-width="4" />
+    <path d="M 335,220 C 340,210 350,215 345,225 C 350,215 360,220 355,230" stroke-width="3" />
+    <path d="M 335,245 L 355,240" stroke-width="3" />
+    <path d="M 315,365 L 323,369 L 319,376 L 311,372 Z" fill="url(#purpleGrad)" stroke="none" />
+    <path d="M 327,367 L 335,371 L 331,378 L 323,374 Z" fill="url(#purpleGrad)" stroke="none" />
+    <path d="M 390,190 C 405,180 400,165 390,175 C 380,185 390,200 405,195" stroke-width="2.5" />
+    <path d="M 425,180 L 433,184 L 429,191 L 421,187 Z" fill="url(#purpleGrad)" stroke="none" />
+    
+    <path d="M 220,350 Q 250,330 280,360" stroke-width="2" opacity="0.6" />
+    <text x="250" y="380" fill="url(#purpleGrad)" font-family="'Montserrat', sans-serif" font-size="12" font-weight="600" letter-spacing="1" stroke="none">1447 H</text>
+  </g>
+</svg>

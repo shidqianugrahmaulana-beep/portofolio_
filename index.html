@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shidqi Anugrah Maulana | Portfolio Profesional</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* Gaya loading pada tombol Kirim ke Gmail */
+        #submit-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            transition: opacity 0.2s ease, transform 0.2s ease;
+        }
+
+        #submit-btn:disabled {
+            opacity: 0.8;
+            cursor: not-allowed;
+        }
+
+        #submit-btn .btn-spinner {
+            display: none;
+            width: 16px;
+            height: 16px;
+            border: 2.5px solid rgba(255, 255, 255, 0.35);
+            border-top-color: #ffffff;
+            border-radius: 50%;
+            animation: spinTombolKirim 0.75s linear infinite;
+        }
+
+        #submit-btn.is-loading .btn-spinner {
+            display: inline-block;
+        }
+
+        #submit-btn.is-loading .btn-icon {
+            display: none;
+        }
+
+        @keyframes spinTombolKirim {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- PRELOADER (Layar Loading Awal dengan Foto) -->
+    <div id="preloader">
+        <div class="loader-content">
+            <div class="loader-avatar-wrapper">
+                <div class="spinner-ring"></div>
+                <img src="img/WhatsApp Image 2026-12-10 at 20.21.01.jpeg" alt="Loading Shidqi">
+            </div>
+            <p class="loader-text">Memuat Portofolio<span class="dots">...</span></p>
+        </div>
+    </div>
+
+    <header class="header">
+        <a href="#home" class="logo">Shidqi A.M<span>.</span></a>
+        
+        <nav class="navbar" id="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About Me</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+            <!-- Tombol Light / Dark Mode -->
+            <button id="theme-toggle" class="theme-btn" aria-label="Ganti Tema">
+                <i class="fas fa-sun"></i>
+            </button>
+            <!-- Tombol Menu Mobile -->
+            <button id="menu-toggle" class="menu-btn" aria-label="Buka Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section" id="home">
+            <div class="hero-content">
+                <h3>Halo, Saya</h3>
+                <h1><span class="typed-name"></span><span class="cursor">|</span></h1>
+                <p class="typed-role-wrapper"><span class="typed-role"></span><span class="cursor">|</span></p>
+                <p class="tagline">Menciptakan pengalaman digital yang efektif dan memukau.</p>
+                <div class="social-media">
+                    <a href="https://www.instagram.com/davega_01" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://wa.me/+6287810290097" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="hero-image-orbit">
+                <div class="hero-image">
+                    <img src="img/WhatsApp Image 2026-12-10 at 20.21.02.jpeg" alt="Foto Profil Shidqi">
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="about">
+            <h2 class="section-title">Mengenal <span>Diriku</span></h2>
+            <div class="about-container">
+                <p>"Saya seorang santri dengan pengalaman 4 bulan dalam belajar <span class="highlight-word">B. Arab</span> dan juga 4 bulan dengan <span class="highlight-word">pengalaman</span> coding dan <span class="highlight-word">bikin</span> web. Saya bersemangat membangun solusi web yang intuitif dan berkinerja tinggi, mengubah ide-ide kompleks menjadi produk digital yang fungsional dan indah.
+                    Dan pada tahun kedua saya disini tepatnya selama lima semester awal,saya mempelajari
+                    bahasa inggris."</p>
+                <p>Saya percaya pada pembelajaran berkelanjutan dan selalu mencari tantangan baru untuk mengembangkan keahlian saya dan lebih <span class="highlight-word">profesional</span> dari sebelumnya.</p>
+            </div>
+        </section>
+
+        <section class="section" id="skills">
+            <h2 class="section-title">Skill <span>Saya</span></h2>
+            <div class="skills-grid">
+                <div class="skill-item"><i class="fab fa-html5"></i><h3>HTML5</h3></div>
+                <div class="skill-item"><i class="fab fa-css3-alt"></i><h3>CSS3</h3></div>
+                <div class="skill-item"><i class="fab fa-python"></i><h3>Python</h3></div>
+                <div class="skill-item"><i class="fab fa-js"></i><h3>JavaScript</h3></div>
+            </div>
+        </section>
+
+        <section class="section" id="projects">
+            <h2 class="section-title">Projects <span>Saya</span></h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <img src="img/Gemini_Generated_Image_o9r8t9o9r8t9o9r8.png" alt="Project Tahajji">
+                    <div class="project-details">
+                        <h4>Project Tahajji</h4>
+                        <p>Video Tahajji Al-Qur'an.</p>
+                        <a href="https://youtu.be/SRIw6Ar2S4I?si=nReVeetr4pO1TCzF" class="btn-small" target="_blank">Lihat Proyek <i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="img/Gemini_Generated_Image_mnxv49mnxv49mnxv.png" alt="Tasmi Al-Qur'an Juz 30">
+                    <div class="project-details">
+                        <h4>Tasmi' Al-Qur'an Juz 30</h4>
+                        <p>Video Tahfidz.</p>
+                        <a href="https://youtu.be/-XKOrPGX5eE?si=hiZQCvwjt82hUiwz" class="btn-small" target="_blank">Lihat Proyek <i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="img/Gemini_Generated_Image_3o8rgn3o8rgn3o8r.png" alt="Syarh Az-Zalzalah">
+                    <div class="project-details">
+                        <h4>Syarh Az-Zalzalah</h4>
+                        <p>Video Syarh Surat Az-Zalzalah.</p>
+                        <a href="https://youtu.be/7FA0NLIlCQc?si=1NNJQCrvJHmPwLwM" class="btn-small" target="_blank">Lihat Proyek <i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="img/Gemini_Generated_Image_5gzfh15gzfh15gzf.png" alt="Poster">
+                    <div class="project-details">
+                        <h4>Poster</h4>
+                        <p>Poster yang saya buat.</p>
+                        <a href="img/WhatsApp Image 2025-12-17 at 10.24.31_43dba96b.jpg" class="btn-small" target="_blank">Lihat Proyek <i class="fas fa-external-link-alt"></i></a>
+                    </div> 
+                </div>
+                <div class="project-card">
+                    <img src="img/Gemini_Generated_Image_fg9wwffg9wwffg9w.png" alt="Tugas Slicing Web">
+                    <div class="project-details">
+                        <h4>Slicing</h4>
+                        <p>Ini tugas slicing web saya.</p>
+                        <a href="http://127.0.0.1:5502/index.html" class="btn-small" target="_blank">Lihat Proyek <i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="img/ChatGPT Image Jun 17, 2026, 09_14_10 PM.png" alt="Tugas Django Sipustaka">
+                    <div class="project-details">
+                        <h4>Coding</h4>
+                        <p>Tugas Django Sipustaka.</p>
+                        <a href="https://maulanashidqi.pythonanywhere.com/" class="btn-small" target="_blank">Lihat Proyek <i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="img/Gemini_Generated_Image_r3oplvr3oplvr3op.png" alt="Video Bahasa Arab">
+                    <div class="project-details">
+                        <h4>Video B. Arab</h4>
+                        <p>Vlog tentang pekerjaan orang tua.</p>
+                        <a href="https://youtu.be/y4SNZfmq82M?si=QXzIZaMnS9y9dpCn" class="btn-small" target="_blank">Lihat Proyek <i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="img/Gemini_Generated_Image_mnxv49mnxv49mnxv.png" alt="Tasmi Al-Qur'an Juz 29">
+                    <div class="project-details">
+                        <h4>Tasmi' Al-Qur'an Juz 29</h4>
+                        <p>Video tahfidz.</p>
+                        <a href="https://drive.google.com/file/d/1-2LxGIgueSAfjLQdSgtgFCh0bZjPydkA/view?usp=drive_link" class="btn-small" target="_blank">Lihat Proyek <i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+
+                <!-- CARD 1: KARYA TULIS SHIDQI -->
+                <div class="project-card">
+                    <img src="img/image.png" alt="Karya Tulis Mulazamah">
+                    <div class="project-details">
+                        <h4>Mulazamah Yasalam</h4>
+                        <p>Karya tulis shidqi.</p>
+                        <a href="https://docs.google.com/document/d/1QQpMtVizS1pJEW4Aw_6hhDJ14-VG28xNmBRW8flHKZQ/edit?tab=t.0" class="btn-small" target="_blank">Lihat Proyek <i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+
+                <!-- CARD 2: TASMI MUTUN KESATU -->
+                <div class="project-card">
+                    <img src="img/4ea61931-3a9e-4580-93f4-a9dea3deda5a.jpg" alt="Tasmi Mutun Aqidatuna">
+                    <div class="project-details">
+                        <h4>Mulazamah Yasalam</h4>
+                        <p>Tasmi' mutun.</p>
+                        <div class="dropdown-container">
+                            <button type="button" class="btn-small dropbtn">
+                                Lihat Proyek <i class="fas fa-caret-down"></i>
+                            </button>
+                            <div class="dropdown-menu">
+                                <a href="https://drive.google.com/file/d/1wvlO8l_Q3Ycq4iTs7TCnF4UVEk0ZElna/view?usp=drive_link" target="_blank">Aqidatuna Marhalah 1</a>
+                                <a href="https://drive.google.com/file/d/14ZnV8lk-c1AWZNgEdrzT1btvmvTGVpmH/view?usp=drive_link" target="_blank">Aqidatuna Marhalah 2</a>
+                                <a href="https://drive.google.com/file/d/17De0QT_KQFnxEeq754PsVTT7p-sEdR-g/view?usp=drive_link" target="_blank">Aqidatuna Marhalah 3</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD 3: TASMI MUTUN KEDUA -->
+                <div class="project-card">
+                    <img src="img/78adb7a5-af22-4d22-8293-21b97e0dfbee.jpg" alt="Tasmi Mutun Fathul Aliy">
+                    <div class="project-details">
+                        <h4>Mulazamah Yasalam</h4>
+                        <p>Tasmi' mutun.</p>
+                        <div class="dropdown-container">
+                            <button type="button" class="btn-small dropbtn">
+                                Lihat Proyek <i class="fas fa-caret-down"></i>
+                            </button>
+                            <div class="dropdown-menu">
+                                <a href="https://drive.google.com/file/d/1KGEgRJyfB_BnVsllEPkfN9lcwfK-tPhF/view?usp=drive_link" target="_blank">Fathul 'Aliy Marhalah 1</a>
+                                <a href="https://drive.google.com/file/d/1aiyxKq2Eacchy5es2icyYG3ek0xM3ufr/view?usp=drive_link" target="_blank">Fathul 'Aliy Marhalah 2</a>
+                                <a href="https://drive.google.com/file/d/1MRNbNEset0ygzdBVo0LpKc6mxymwJzQK/view?usp=drive_link" target="_blank">Fathul 'Aliy Marhalah 3</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD 4: TASMI MUTUN KETIGA -->
+                <div class="project-card">
+                    <img src="img/gemini-svg.svg" alt="Tasmi Mutun Nabiyuna">
+                    <div class="project-details">
+                        <h4>Mulazamah Yasalam</h4>
+                        <p>Tasmi' mutun.</p>
+                        <div class="dropdown-container">
+                            <button type="button" class="btn-small dropbtn">
+                                Lihat Proyek <i class="fas fa-caret-down"></i>
+                            </button>
+                            <div class="dropdown-menu">
+                                <a href="https://drive.google.com/file/d/1x-aqvZ1VJxu8qS31BbvIxRAoYeqohPbW/view?usp=drive_link" target="_blank">Nabiyuna Marhalah 1</a>
+                                <a href="https://drive.google.com/file/d/1mGbn0uhcYjn_8tstE3j6SmtzSxAaznws/view?usp=drive_link" target="_blank">Nabiyuna Marhalah 2</a>
+                                <a href="https://drive.google.com/file/d/1HlEJuchZUwdtf9Jc2S6BnCjNI5q8fGLR/view?usp=drive_link" target="_blank">Nabiyuna Marhalah 3</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ================= CARD TUGAS BAHASA INGGRIS ================= -->
+                <div class="project-card">
+                    <img src="img/Screenshot 2026-12-10 203550.png" alt="Tugas Bahasa Inggris" onerror="this.src='';">
+                    <div class="project-details">
+                        <h4>Tugas Bahasa Inggris</h4>
+                        <p>Kumpulan tugas Bahasa Inggris.</p>
+                        
+                        <div class="dropdown-container">
+                            <button type="button" class="btn-small dropbtn">
+                                Lihat Proyek <i class="fas fa-caret-down"></i>
+                            </button>
+                            <div class="dropdown-menu">
+                                <a href="https://youtube.com/shorts/TVnknf1wtiQ?si=SihmORBugwgBrz8-" target="_blank">Video 1</a>
+                                <a href="https://youtube.com/shorts/ecJoAwDNqsI?si=cRvbOcQiWk237aaC" target="_blank">Video 2</a>
+                                <a href="https://youtube.com/shorts/rZDjNITl4EM?si=rDvwdQEHfC4cHN2T" target="_blank">Video 3</a>
+                                <a href="https://youtu.be/1OoY8K7c2yg?si=Hr3cQgW6VNG31e7O" target="_blank">Video 4</a>
+                                <a href="https://youtu.be/TP6LfKDOvvc?si=V1T9lNyEjuOSTGIc" target="_blank">Video 5</a>
+                                <a href="https://youtu.be/y_EysFfuJJ8?si=v699I8O-SVMQPSi6" target="_blank">Video 6</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- ================= CARD TUGAS REACT ================= -->
+                <div class="project-card">
+                    <img src="img/images.png" alt="Tugas React" onerror="this.src='';">
+                    <div class="project-details">
+                        <h4>Tugas React</h4>
+                        <p>Kumpulan proyek & latihan React JS.</p>
+                        
+                        <div class="dropdown-container">
+                            <button type="button" class="btn-small dropbtn">
+                                Lihat Proyek <i class="fas fa-caret-down"></i>
+                            </button>
+                            <div class="dropdown-menu">
+                                <a href=" http://localhost:5173/" target="_blank">Tugas React 1</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div> <!-- Penutup projects-grid -->
+        </section>
+        <section class="section" id="gallery">
+            <h2 class="section-title">Galeri <span>Saya</span></h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="img/WhatsApp Image 2026-12-14 at 09.53.04.jpeg" alt="Dokumentasi Profil & Kegiatan">
+                    <div class="gallery-caption">
+                        <span>Kegiatan Santri: bermain futsal</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="img/WhatsApp Image 2026-12-14 at 09.53.03.jpeg" alt="Desain Poster">
+                    <div class="gallery-caption">
+                        <span>Kegiatan Santri: membantu warga</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="img/fotbar.jpeg" alt="Ilustrasi Desain">
+                    <div class="gallery-caption">
+                        <span>flexing</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="img/me.jpeg" alt="Proses Slicing Web">
+                    <div class="gallery-caption">
+                        <span>me</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section" id="contact">
+            <h2 class="section-title">Hubungi <span>Saya</span></h2>
+            <div class="contact-wrapper">
+                <div class="contact-info-table">
+                    <h3>Informasi Kontak</h3>
+                    <table>
+                        <tr>
+                            <td><i class="fas fa-envelope"></i> Email</td>
+                            <td>: anugrahmaulanashidqi@gmail.com</td>
+                        </tr>
+                        <tr>
+                            <td><i class="fas fa-phone"></i> Telepon</td>
+                            <td>: +62 87810290097</td>
+                        </tr>
+                        <tr>
+                            <td><i class="fas fa-map-marker-alt"></i> Lokasi</td>
+                            <td>: Bekasi, Indonesia</td>
+                        </tr>
+                        <tr>
+                            <td><i class="fab fa-linkedin"></i> LinkedIn</td>
+                            <td>: Shidqi</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <!-- Form Terhubung Langsung ke Gmail via FormSubmit -->
+                <form class="contact-form" id="contact-form">
+                    <h3>Kirim Pesan</h3>
+
+                    <div class="input-group">
+                        <input type="text" id="name" name="name" placeholder="Nama Lengkap" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" id="email" name="email" placeholder="Alamat Email Anda" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="text" id="subject" name="subject" placeholder="Subjek Pesan" required>
+                    </div>
+                    <div class="input-group">
+                        <textarea id="message" name="message" rows="6" placeholder="Tulis pesan Anda di sini..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-primary" id="submit-btn">
+                        <span class="btn-spinner" aria-hidden="true"></span>
+                        <span class="btn-text">Kirim ke Gmail</span>
+                        <i class="fas fa-paper-plane btn-icon"></i>
+                    </button>
+                    <p id="form-status" style="margin-top: 0.5rem; font-size: 0.95rem;"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 <a href="#">Shidqi Anugrah Maulana</a>. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+        // Paksa layar loading hilang maksimal 1.2 detik setelah halaman terbuka
+        setTimeout(function () {
+            var pre = document.getElementById('preloader');
+            if (pre) {
+                pre.style.opacity = '0';
+                pre.style.visibility = 'hidden';
+                pre.style.pointerEvents = 'none';
+                setTimeout(function () {    
+                    pre.style.display = 'none';
+                }, 300);
+            }
+        }, 1200);
+
+        // Efek loading pada tombol Kirim ke Gmail saat form dikirim
+        (function () {
+            const form = document.getElementById('contact-form');
+            const submitBtn = document.getElementById('submit-btn');
+            if (!form || !submitBtn) return;
+
+            const btnText = submitBtn.querySelector('.btn-text');
+            const defaultText = btnText ? btnText.textContent : 'Kirim ke Gmail';
+            let resetTimer = null;
+
+            function setButtonLoading(isLoading) {
+                submitBtn.disabled = isLoading;
+                submitBtn.classList.toggle('is-loading', isLoading);
+                if (btnText) {
+                    btnText.textContent = isLoading ? 'Mengirim...' : defaultText;
+                }
+            }
+
+            form.addEventListener('submit', function () {
+                setButtonLoading(true);
+
+                // Batas aman agar tombol tidak terkunci selamanya jika script.js tidak meresetnya
+                clearTimeout(resetTimer);
+                resetTimer = setTimeout(function () {
+                    setButtonLoading(false);
+                }, 8000);
+            });
+
+            // Jika di js/script.js ada fetch atau proses kirim, panggil window.setSubmitBtnLoading(false) saat selesai
+            window.setSubmitBtnLoading = setButtonLoading;
+        })();
+    </script>
+</body>
+</html>
